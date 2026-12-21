@@ -128,3 +128,15 @@ h1,h2,h3,p{text-wrap:pretty}
 .bids p{color:white}
 #low:checked~.high,#high:checked~.low{display:none}
 .bids b{color:var(--key)}
+
+.demos{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:5%;margin:52px 0 0}
+.demos article{display:flex;flex-direction:column;border-top:3px solid var(--ink);padding:24px 0}
+.demos h3{margin:8px 0 0}.demos p{font-size:17px;margin:12px 0 22px}
+.demos .actions{margin-top:auto;color:var(--accent);gap:12px 22px}
+footer{flex-wrap:wrap;min-height:84px;height:auto;padding-block:20px}
+.bio{align-items:flex-start}.bio a{white-space:nowrap}
+.hero .actions{gap:16px 21px}
+@media(max-width:740px){.demos{grid-template-columns:1fr;gap:12px;margin-top:30px}footer .who{min-width:60%}.bio a{justify-self:start}}
+#work .show+div{scroll-margin-top:24px}
+.demos+.show,.show+.row{margin-top:42px}
+@media(max-width:420px){.hero .actions a:last-child{flex-basis:auto}.hero h1{font-size:clamp(39px,12vw,50px)}}
